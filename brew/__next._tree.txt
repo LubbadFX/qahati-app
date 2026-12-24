@@ -1,0 +1,5 @@
+:HL["/qahati-app/_next/static/chunks/3njf7c_fxip29.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"brew","h":96,"c":"$Q2"}]]
+0:{"b":"VQUi5FrVFO7h9HXchFWBR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

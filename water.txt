@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/qahati-app/_next/static/chunks/2vzm31vz4uunf.js"
+3:"/qahati-app/_next/static/chunks/2_7y1ab7fm2yw.js"
+4:I[2405,["$2","$3"],"LabProvider"]
+5:I[3020,["$2","$3"],"SiteHeader"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:I[22016,["$2","$3"],""]
+c:"/qahati-app/_next/static/chunks/1aoogjcmsegdr.js"
+d:I[78024,["$2","$3","$c"],"WaterCalculator"]
+e:I[97367,["$2","$3"],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2","$3"],"$11"]
+14:"MetadataBoundary"
+15:I[97367,["$2","$3"],"$14"]
+17:I[68027,["$2","$3"],"default",1]
+:HL["/qahati-app/_next/static/chunks/3njf7c_fxip29.css","style"]
+:HC["/",""]
+a:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","div",null,{"className":"mt-3 mb-4 px-1 md:mt-6 md:mb-6 md:px-0","children":[["$","h1",null,{"className":"text-2xl font-extrabold md:text-4xl","children":"حاسبة الماء"}],["$","p",null,{"className":"mt-1 max-w-prose text-ink-soft","children":["وصفات ",["$","bdi",null,{"children":"Barista Hustle"}],": محلولان مركزان وماء مقطر، لأي كمية."]}]]}],["$","$Ld",null,{}]],[["$","script","script-0",{"src":"/qahati-app/_next/static/chunks/1aoogjcmsegdr.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":"water","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","water"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/qahati-app/_next/static/chunks/3njf7c_fxip29.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/qahati-app/_next/static/chunks/2vzm31vz4uunf.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/qahati-app/_next/static/chunks/2_7y1ab7fm2yw.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"min-h-dvh pb-24 md:pb-12","children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"mx-auto w-full max-w-[1240px] px-3 md:px-6","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","div",null,{"className":"mt-3 mb-4 px-1 md:mt-6 md:mb-6 md:px-0","children":[["$","h1",null,{"className":"text-2xl font-extrabold md:text-4xl","children":"صفحة غير موجودة"}],["$","p",null,{"className":"mt-1 max-w-prose text-ink-soft","children":"لا توجد شاشة على هذا العنوان."}]]}],["$","$L8",null,{"href":"/","className":"inline-flex h-12 items-center rounded-control bg-ink px-6 font-semibold text-paper hover:bg-glass-raised","children":"العودة إلى الوصفة"}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/qahati-app/_next/static/chunks/3njf7c_fxip29.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"VQUi5FrVFO7h9HXchFWBR"}
+a:C
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ced6c3"}]]
+18:I[27201,["$2","$3"],"IconMark"]
+10:null
+16:[["$","title","0",{"children":"الماء | قهوتي"}],["$","meta","1",{"name":"description","content":"وصفة V60 محسوبة من بيانات قهوتك، مع سبب كل رقم فيها."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","link","3",{"rel":"icon","href":"/qahati-app/icon.svg?icon.2q_kpsvout_cl.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","4",{}]]
