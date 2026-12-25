@@ -1,4 +1,4 @@
-:HL["/qahati-app/_next/static/chunks/35myb2m8tuu67.css","style"]
+:HL["/qahati-app/_next/static/chunks/3njf7c_fxip29.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"rxuaeZRV3wzUYh-WqbgCq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"yLI1NiWyu8aZbErEFzZxn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
